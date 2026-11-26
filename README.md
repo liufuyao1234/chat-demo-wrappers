@@ -9,6 +9,14 @@
 | Windows 桌面 | 便携 exe / NSIS 安装包 | Electron 31 外壳 + 本地静态服务 |
 | 安卓 | APK（Android 7.0+） | 原生 Java Activity + 系统 WebView + assets 拦截 |
 
+![桌面版](docs/screenshots/desktop.png)
+
+<sub>桌面版（Windows）</sub>
+
+![安卓版](docs/screenshots/android.png)
+
+<sub>安卓版（Android 14 模拟器实机运行）</sub>
+
 ## 仓库结构
 
 ```
