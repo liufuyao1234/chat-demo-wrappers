@@ -1,0 +1,55 @@
+{
+  "name": "chatdemo-desktop",
+  "productName": "ChatDemo",
+  "version": "0.1.4",
+  "description": "DeepSeek API 使用 demo 桌面版（Electron 外壳）",
+  "main": "main.js",
+  "license": "MIT",
+  "author": "chat-demo-wrappers contributors",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist:portable": "electron-builder --win portable --x64",
+    "dist:setup": "electron-builder --win nsis --x64",
+    "icons": "python ../tools/make_icons.py"
+  },
+  "devDependencies": {
+    "electron": "31.7.7",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.deepseek.chatdemo",
+    "productName": "ChatDemo",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.js",
+      "package.json",
+      "web/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "ChatDemo-${version}-portable.exe"
+    },
+    "portable": {
+      "requestExecutionLevel": "user"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "ChatDemo-${version}-setup.exe"
+    }
+  }
+}

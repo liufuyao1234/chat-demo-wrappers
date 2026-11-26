@@ -1,0 +1,16 @@
+# Node / Electron
+node_modules/
+dist/
+out/
+*.log
+
+# Android build outputs
+android/build/
+android/dist/
+android/keystore/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
